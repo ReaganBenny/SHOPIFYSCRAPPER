@@ -181,7 +181,7 @@ class ShopifyScraper {
         return `
             <div class="product-card">
                 <div class="d-flex align-items-center">
-                    ${product.image_url ? `<img src="${product.image_url}" class="product-image me-3" alt="${product.name}">` : '<div class="bg-secondary rounded me-3" style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center;"><i class="fas fa-image text-muted"></i></div>'}
+                    ${product.image_url ? `<img src="${product.image_url}" class="product-image me-3" alt="${product.name}" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<div class="bg-secondary rounded me-3" style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center;"><i class="fas fa-image text-muted"></i></div>'}
                     <div class="flex-grow-1">
                         <h6 class="mb-1">${product.name}</h6>
                         <p class="text-success mb-1">${product.price}</p>
